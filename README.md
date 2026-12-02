@@ -15,12 +15,12 @@ Este repositório distribui os **instaladores oficiais, pacotes portáteis, chec
 ## Como Instalar
 
 ### Opção 1 — Instalador Oficial Windows (Recomendado)
-1. Acesse a [última release](https://github.com/NiccolasMS/aurora-wallpaper-releases/releases/latest) e baixe **`AuroraWallpaper-Setup-3.3.1.exe`**.
+1. Acesse a [última release](https://github.com/NiccolasMS/aurora-wallpaper-releases/releases/latest) e baixe **`AuroraWallpaper-Setup-3.3.2.exe`**.
 2. Execute o instalador (instala em `%LOCALAPPDATA%\Programs\AuroraWallpaper` **sem exigir permissão de Administrador / UAC**).
 3. O instalador registra automaticamente o protocolo `aurora://` e opcionalmente a inicialização silenciosa na bandeja (`--tray`).
 
 ### Opção 2 — Pacote Portátil Self-Contained (`.zip`)
-1. Baixe **`AuroraWallpaper-3.3.1-win-x64-self-contained.zip`**.
+1. Baixe **`AuroraWallpaper-3.3.2-win-x64-self-contained.zip`**.
 2. Extraia para qualquer pasta do seu usuário e execute `AuroraWallpaper.exe` (.NET 10 x64 já embutido).
 
 ---
@@ -28,7 +28,7 @@ Este repositório distribui os **instaladores oficiais, pacotes portáteis, chec
 ## Verificação de Integridade (`SHA256SUMS.txt`)
 
 ```powershell
-(Get-FileHash .\AuroraWallpaper-Setup-3.3.1.exe -Algorithm SHA256).Hash.ToLowerInvariant()
+(Get-FileHash .\AuroraWallpaper-Setup-3.3.2.exe -Algorithm SHA256).Hash.ToLowerInvariant()
 Get-Content .\SHA256SUMS.txt
 ```
 
@@ -36,7 +36,8 @@ Get-Content .\SHA256SUMS.txt
 
 ## Destaques Recentes
 
-- **`v3.3.1` (*Hotfix Click-Through + Ultra-Light StudioUI `-98,9%` CPU*):** Click-through 100% restaurado no `CursorFxOverlayWindow` no Windows 11 26H1 (`AllowsTransparency="True"` + 279 Hz nativo), mantendo intacta a redução de **`-98,9%` CPU** na janela do Studio (`5,70%` → `0,06%` no WebView2 via shaders *Hover-Only*, gradiente estático sem `blur-[140px]` animado e `ResizeObserver` nos canvases).
-- **`v3.2.0` – `v3.2.1` (*Ultra-Performance, 100% PT/EN, Focus Mode, Per-App Rules & Saved Setups*):** Perfil lean + `MemoryUsageTargetLevel.Low` no WebView2, tradução 100% `PT-BR ↔ EN-US`, **Modo Reunião / Boss Key (`Ctrl+Alt+F`)**, **Regras por Aplicativo (`.exe`)**, **Presets de Setup Integrados** (1 clique / `Ctrl+K`) e **143 testes passando**.
+- **`v3.3.2` (*Barra Neon Áudio-Reativa WASAPI + Hot-Swap Automático*):** Reconexão automática ao trocar saída de áudio do Windows (caixa ↔ fone USB ↔ Voicemod), suporte 24-bit PCM, ganho perceptual com *noise gate* no FFT e espectro real de 32 bandas nos 4 efeitos de áudio da barra (`144` testes passando).
+- **`v3.3.0` – `v3.3.1` (*Ultra-Light StudioUI `-98,9%` CPU*):** Queda de `5,70%` → `0,06%` CPU no WebView2 com a janela aberta (shaders *Hover-Only*, gradiente estático sem `blur-[140px]` animado, `ResizeObserver` nos canvases) + Cursor FX 100% click-through em 279 Hz nativo.
+- **`v3.2.0` – `v3.2.1` (*Ultra-Performance, 100% PT/EN, Focus Mode, Per-App Rules & Saved Setups*):** Perfil lean + `MemoryUsageTargetLevel.Low` no WebView2, tradução 100% `PT-BR ↔ EN-US`, **Modo Reunião / Boss Key (`Ctrl+Alt+F`)**, **Regras por Aplicativo (`.exe`)** e **Presets de Setup Integrados**.
 - **`v3.1.0` – `v3.1.1`:** Pop-up automático de atualização, Galeria Oficial (`gallery-v1` com SHA-256 + anti-ZipSlip), Export/Import `.aurora-profile.json`, Painel de Saúde e Central `/docs`.
 - **`v3.0.0` – `v3.0.3` (*Centurion 400 + Win11 26H1*):** **400 efeitos únicos de Cursor FX** (`100×4` + `.ANI` 30 FPS + `21` sons) e Barra Transparente `ExplorerTAP` (`TranslucentTB 2026.4`).
