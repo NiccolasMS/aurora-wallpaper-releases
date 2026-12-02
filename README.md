@@ -15,12 +15,12 @@ Este repositório distribui os **instaladores oficiais, pacotes portáteis, chec
 ## Como Instalar
 
 ### Opção 1 — Instalador Oficial Windows (Recomendado)
-1. Acesse a [última release](https://github.com/NiccolasMS/aurora-wallpaper-releases/releases/latest) e baixe **`AuroraWallpaper-Setup-3.2.0.exe`**.
+1. Acesse a [última release](https://github.com/NiccolasMS/aurora-wallpaper-releases/releases/latest) e baixe **`AuroraWallpaper-Setup-3.2.1.exe`**.
 2. Execute o instalador (instala em `%LOCALAPPDATA%\Programs\AuroraWallpaper` **sem exigir permissão de Administrador / UAC**).
 3. O instalador registra automaticamente o protocolo `aurora://` e opcionalmente a inicialização silenciosa na bandeja (`--tray`).
 
 ### Opção 2 — Pacote Portátil Self-Contained (`.zip`)
-1. Baixe **`AuroraWallpaper-3.2.0-win-x64-self-contained.zip`**.
+1. Baixe **`AuroraWallpaper-3.2.1-win-x64-self-contained.zip`**.
 2. Extraia para qualquer pasta do seu usuário e execute `AuroraWallpaper.exe` (.NET 10 x64 já embutido).
 
 ---
@@ -28,7 +28,7 @@ Este repositório distribui os **instaladores oficiais, pacotes portáteis, chec
 ## Verificação de Integridade (`SHA256SUMS.txt`)
 
 ```powershell
-(Get-FileHash .\AuroraWallpaper-Setup-3.2.0.exe -Algorithm SHA256).Hash.ToLowerInvariant()
+(Get-FileHash .\AuroraWallpaper-Setup-3.2.1.exe -Algorithm SHA256).Hash.ToLowerInvariant()
 Get-Content .\SHA256SUMS.txt
 ```
 
@@ -36,7 +36,8 @@ Get-Content .\SHA256SUMS.txt
 
 ## Destaques Recentes
 
-- **`v3.2.0` (*Ultra-Performance, 100% PT/EN, Focus Mode, Per-App Rules & Saved Setups*):** Frame pacing adaptativo no Cursor FX (120 FPS em movimento / 60 FPS parado em monitores 144–279 Hz), perfil lean + `MemoryUsageTargetLevel.Low` no WebView2, tradução 100% `PT-BR ↔ EN-US` (incluindo badges, descrições, toasts e portais), **Modo Reunião / Boss Key (`Ctrl+Alt+F`)**, **Regras por Aplicativo (`.exe`)**, **Presets de Setup Integrados** (1 clique / `Ctrl+K`) e **143 testes passando**.
+- **`v3.2.1` (*Hotfix: VSync 100% Nativo 60–360 Hz no Cursor FX*):** Removido throttle artificial no `CursorFxOverlayWindow`, restaurando fluidez 100% nativa (até 279–360 Hz sem pulo de quadro) enquanto preserva todas as economias reais de RAM da `v3.2.0` (`-35%` Host, `-31%` Player, `-71%` Watchdog).
+- **`v3.2.0` (*Ultra-Performance, 100% PT/EN, Focus Mode, Per-App Rules & Saved Setups*):** Perfil lean + `MemoryUsageTargetLevel.Low` no WebView2, tradução 100% `PT-BR ↔ EN-US`, **Modo Reunião / Boss Key (`Ctrl+Alt+F`)**, **Regras por Aplicativo (`.exe`)**, **Presets de Setup Integrados** (1 clique / `Ctrl+K`) e **143 testes passando**.
 - **`v3.1.1` (*Full-App i18n, Startup Update Pop-up & Site Parity*):** Pop-up automático de nova atualização ao abrir o Studio (com changelog e 1-clique), tradução `PT-BR` ↔ `EN-US` nas **9 abas completas** do app e paridade 100% do site oficial.
 - **`v3.1.0` (*Gallery, Profiles, Diagnostics & Global Docs*):** Galeria Oficial real (`gallery-v1`, 8 shaders WebGL2 verificados por SHA-256 + anti-ZipSlip), Export/Import `.aurora-profile.json`, Painel de Saúde em tempo real, Central `/docs`, GitHub Actions CI e **141 testes passando**.
 - **`v3.0.3`:** Transparência da Barra de Tarefas no **Windows 11 26H1 (`Build 28000+`)** com `ExplorerTAP` base **TranslucentTB `2026.4`** e auto-recuperação.
