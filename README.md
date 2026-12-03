@@ -15,12 +15,12 @@ Este repositório distribui os **instaladores oficiais, pacotes portáteis, chec
 ## Como Instalar
 
 ### Opção 1 — Instalador Oficial Windows (Recomendado)
-1. Acesse a [última release](https://github.com/NiccolasMS/aurora-wallpaper-releases/releases/latest) e baixe **`AuroraWallpaper-Setup-3.3.3.exe`**.
+1. Acesse a [última release](https://github.com/NiccolasMS/aurora-wallpaper-releases/releases/latest) e baixe **`AuroraWallpaper-Setup-3.4.0.exe`**.
 2. Execute o instalador (abre direto no assistente moderno, sem pop-up prévio; instala em `%LOCALAPPDATA%\Programs\AuroraWallpaper` **sem exigir UAC**, ou para todos os usuários dentro do próprio assistente).
 3. O instalador registra automaticamente o protocolo `aurora://` e opcionalmente a inicialização silenciosa na bandeja (`--tray`).
 
 ### Opção 2 — Pacote Portátil Self-Contained (`.zip`)
-1. Baixe **`AuroraWallpaper-3.3.3-win-x64-self-contained.zip`**.
+1. Baixe **`AuroraWallpaper-3.4.0-win-x64-self-contained.zip`**.
 2. Extraia para qualquer pasta do seu usuário e execute `AuroraWallpaper.exe` (.NET 10 x64 já embutido).
 
 ---
@@ -28,7 +28,7 @@ Este repositório distribui os **instaladores oficiais, pacotes portáteis, chec
 ## Verificação de Integridade (`SHA256SUMS.txt`)
 
 ```powershell
-(Get-FileHash .\AuroraWallpaper-Setup-3.3.3.exe -Algorithm SHA256).Hash.ToLowerInvariant()
+(Get-FileHash .\AuroraWallpaper-Setup-3.4.0.exe -Algorithm SHA256).Hash.ToLowerInvariant()
 Get-Content .\SHA256SUMS.txt
 ```
 
@@ -36,9 +36,8 @@ Get-Content .\SHA256SUMS.txt
 
 ## Destaques Recentes
 
-- **`v3.3.3` (*Instalador Integrado + Toggle Padrão nos Perfis*):** Escolha de modo *Só para mim / Todos os usuários* integrada dentro do assistente do instalador (sem pop-up prévio) + clicar novamente no modo ativo (ou em **`Voltar ao Padrão`**) em *Configurações* restaura o perfil **Padrão (`Balanced`)**.
-- **`v3.3.2` (*Barra Neon Áudio-Reativa WASAPI + Hot-Swap Automático*):** Reconexão automática ao trocar saída de áudio do Windows (caixa ↔ fone USB ↔ Voicemod), suporte 24-bit PCM, ganho perceptual com *noise gate* no FFT e espectro real de 32 bandas nos 4 efeitos de áudio da barra (`144` testes passando).
-- **`v3.3.0` – `v3.3.1` (*Ultra-Light StudioUI `-98,9%` CPU*):** Queda de `5,70%` → `0,06%` CPU no WebView2 com a janela aberta (shaders *Hover-Only*, gradiente estático sem `blur-[140px]` animado, `ResizeObserver` nos canvases) + Cursor FX 100% click-through em 279 Hz nativo.
-- **`v3.2.0` – `v3.2.1` (*Ultra-Performance, 100% PT/EN, Focus Mode, Per-App Rules & Saved Setups*):** Perfil lean + `MemoryUsageTargetLevel.Low` no WebView2, tradução 100% `PT-BR ↔ EN-US`, **Modo Reunião / Boss Key (`Ctrl+Alt+F`)**, **Regras por Aplicativo (`.exe`)** e **Presets de Setup Integrados**.
-- **`v3.1.0` – `v3.1.1`:** Pop-up automático de atualização, Galeria Oficial (`gallery-v1` com SHA-256 + anti-ZipSlip), Export/Import `.aurora-profile.json`, Painel de Saúde e Central `/docs`.
-- **`v3.0.0` – `v3.0.3` (*Centurion 400 + Win11 26H1*):** **400 efeitos únicos de Cursor FX** (`100×4` + `.ANI` 30 FPS + `21` sons) e Barra Transparente `ExplorerTAP` (`TranslucentTB 2026.4`).
+- **`v3.4.0` (*Full-Stack QA Hardening — Zero Falhas*):** Correção completa de todos os 9 pontos da auditoria QA: paridade 1:1 dos 8 estilos de relógio do HUD (`NordicClean`, `MinimalDigital`, `RetroArcade`), `taskbar.restoreDefault` persistente, sincronização de áudio WASAPI e rotação de playlists ao importar/aplicar presets e editar playlists, diferenciação real entre `Modo Gamer` e `Modo Trabalho`, sub-abas do Cursor FX sem clipping, `100%` das strings `EN-US` + data dinâmica no HUD, `aurora-cli list` + `show_studio` no Screensaver e **147/147** testes passando.
+- **`v3.3.2` – `v3.3.3` (*Audio WASAPI Hot-Swap + Instalador Integrado + Toggle Padrão*):** Troca automática de saída de áudio + espectro real de 32 bandas, instalador integrado sem pop-up prévio e toggle-off nos perfis rápidos.
+- **`v3.3.0` – `v3.3.1` (*Ultra-Light StudioUI `-98,9%` CPU*):** WebView2 aberto reduzido de `5,70%` → `0,06%` CPU (shaders *Hover-Only*, gradiente estático, `ResizeObserver`) + Cursor FX 100% click-through em 279 Hz nativo.
+- **`v3.2.0` – `v3.2.1`:** Modo Reunião (`Ctrl+Alt+F`), Regras por Aplicativo (`.exe`), Presets de Setup Integrados e WebView2 `MemoryUsageTargetLevel.Low`.
+- **`v3.0.0` – `v3.1.1` (*Centurion 400 + Win11 26H1 + Galeria SHA-256*):** **400 efeitos únicos de Cursor FX**, Barra Transparente `ExplorerTAP` (`TranslucentTB 2026.4`), Galeria Oficial (`gallery-v1`), Painel de Saúde e Pop-up de Auto-Update.
