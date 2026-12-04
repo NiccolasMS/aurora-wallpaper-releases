@@ -15,12 +15,12 @@ Este repositório distribui os **instaladores oficiais, pacotes portáteis, chec
 ## Como Instalar
 
 ### Opção 1 — Instalador Oficial Windows (Recomendado)
-1. Acesse a [última release](https://github.com/NiccolasMS/aurora-wallpaper-releases/releases/latest) e baixe **`AuroraWallpaper-Setup-3.4.1.exe`**.
+1. Acesse a [última release](https://github.com/NiccolasMS/aurora-wallpaper-releases/releases/latest) e baixe **`AuroraWallpaper-Setup-3.5.0.exe`**.
 2. Execute o instalador (abre direto no assistente moderno, sem pop-up prévio; instala em `%LOCALAPPDATA%\Programs\AuroraWallpaper` **sem exigir UAC**, ou para todos os usuários dentro do próprio assistente).
 3. O instalador registra automaticamente o protocolo `aurora://` e opcionalmente a inicialização silenciosa na bandeja (`--tray`).
 
 ### Opção 2 — Pacote Portátil Self-Contained (`.zip`)
-1. Baixe **`AuroraWallpaper-3.4.1-win-x64-self-contained.zip`**.
+1. Baixe **`AuroraWallpaper-3.5.0-win-x64-self-contained.zip`**.
 2. Extraia para qualquer pasta do seu usuário e execute `AuroraWallpaper.exe` (.NET 10 x64 já embutido).
 
 ---
@@ -28,7 +28,7 @@ Este repositório distribui os **instaladores oficiais, pacotes portáteis, chec
 ## Verificação de Integridade (`SHA256SUMS.txt`)
 
 ```powershell
-(Get-FileHash .\AuroraWallpaper-Setup-3.4.1.exe -Algorithm SHA256).Hash.ToLowerInvariant()
+(Get-FileHash .\AuroraWallpaper-Setup-3.5.0.exe -Algorithm SHA256).Hash.ToLowerInvariant()
 Get-Content .\SHA256SUMS.txt
 ```
 
@@ -36,7 +36,7 @@ Get-Content .\SHA256SUMS.txt
 
 ## Destaques Recentes
 
-- **`v3.4.1` (*Full-Stack QA Hardening — Zero Falhas*):** Correção completa de todos os 9 pontos da auditoria QA: paridade 1:1 dos 8 estilos de relógio do HUD (`NordicClean`, `MinimalDigital`, `RetroArcade`), `taskbar.restoreDefault` persistente, sincronização de áudio WASAPI e rotação de playlists ao importar/aplicar presets e editar playlists, diferenciação real entre `Modo Gamer` e `Modo Trabalho`, sub-abas do Cursor FX sem clipping, `100%` das strings `EN-US` + data dinâmica no HUD, `aurora-cli list` + `show_studio` no Screensaver e **147/147** testes passando.
+- **`v3.5.0` (*Full-Stack QA Hardening — Zero Falhas*):** Correção completa de todos os 9 pontos da auditoria QA: paridade 1:1 dos 8 estilos de relógio do HUD (`NordicClean`, `MinimalDigital`, `RetroArcade`), `taskbar.restoreDefault` persistente, sincronização de áudio WASAPI e rotação de playlists ao importar/aplicar presets e editar playlists, diferenciação real entre `Modo Gamer` e `Modo Trabalho`, sub-abas do Cursor FX sem clipping, `100%` das strings `EN-US` + data dinâmica no HUD, `aurora-cli list` + `show_studio` no Screensaver e **147/147** testes passando.
 - **`v3.3.2` – `v3.3.3` (*Audio WASAPI Hot-Swap + Instalador Integrado + Toggle Padrão*):** Troca automática de saída de áudio + espectro real de 32 bandas, instalador integrado sem pop-up prévio e toggle-off nos perfis rápidos.
 - **`v3.3.0` – `v3.3.1` (*Ultra-Light StudioUI `-98,9%` CPU*):** WebView2 aberto reduzido de `5,70%` → `0,06%` CPU (shaders *Hover-Only*, gradiente estático, `ResizeObserver`) + Cursor FX 100% click-through em 279 Hz nativo.
 - **`v3.2.0` – `v3.2.1`:** Modo Reunião (`Ctrl+Alt+F`), Regras por Aplicativo (`.exe`), Presets de Setup Integrados e WebView2 `MemoryUsageTargetLevel.Low`.
